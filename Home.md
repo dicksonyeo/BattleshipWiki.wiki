@@ -1,7 +1,7 @@
 Welcome to the BattleshipWiki wiki!
 
 # 1) Team and Title Details
-
+![](wiki/peaceminusone.png)
 ***
 
 # 2) Overview of the gameplay
