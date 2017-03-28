@@ -22,6 +22,23 @@ Battleship is a video game based on a board game with the same name. The game’
 
 # 3) Game screens and flow
 ![](wiki/homepage.PNG)
+
+This is the homepage of the online Battleship game.
+
+
+![](wiki/reset.PNG)
+
+You can choose to rearrange your ships on your grid either horizontally or vertically if you are not pleased the initial arrangement that has been set up for you once you open the Battleship game. The ships cannot overlap as only one ship can occupy any given square in the grid. This can be done by clicking on 'Reset'.
+
+
+![](wiki/ingame.PNG)
+
+This is the in-game page once you press the 'Play' button where you can start marking your opponent's grid.
+
+
+![](wiki/archive.PNG)
+
+Once you have won one or a few matches, you can view them once you click on 'Archive'.
 ***
 
 # 4) User Interface 
