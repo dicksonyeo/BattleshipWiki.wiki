@@ -21,7 +21,7 @@ Battleship is a video game based on a board game with the same name. The game’
 ***
 
 # 3) Game screens and flow
-![](wiki/homepage.png)
+![](wiki/homepage.PNG)
 ***
 
 # 4) User Interface 
