@@ -89,7 +89,7 @@ Once a shape is completely clicked the diagram that show all the shapes will tur
 # 5) Gameplay
 
 The game is played on two 10 x 10 board by two players. 
-
+![](wiki/board.PNG)
 Each individual box in the board are identified by letter and number. Before the game begins, player can get to choose to arrange their ships on their board or to have the system randomize for them.  
 
 For each game, a player is given 1 ship consisting of 4 boxes, 2 ships with 3 boxes, 3 ships with 2 boxes and 4 little ships of only one box. The goal of the game is to simply sink your opponent’s entire fleet. As the game begin, one of the player who gets the head move is allowed to make his or her move on any block of the opponent’s board. If the block displays a dot, it means the player missed and hit nothing with that move and hence swapping to opponent’s turn. 
