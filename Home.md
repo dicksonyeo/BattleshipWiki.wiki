@@ -142,6 +142,46 @@ As you sink all of your opponent’s ships, you would be announced the winner. H
 
 # 6) Assets
 
+Images:
+Section 1
+-peaceminusone.png
+
+Section 3
+-homepage.PNG
+-reset.PNG
+-ingame.PNG
+-archive.PNG
+
+Section 4
+-grid.PNG
+-usergrid.PNG
+-oppogrid.PNG
+-online.PNG
+-full.PNG
+-random.PNG
+-reset1.PNG
+-lang.PNG
+-link.PNG
+-flow.PNG
+-chat.PNG
+-crossout.PNG
+
+Section 5
+-board.PNG
+-begin.PNG
+-hit.PNG
+-lightdot.PNG
+-darkdot.PNG
+-win.PNG
+
+
+
+
+
+
+
+
+
 
 
 ***
