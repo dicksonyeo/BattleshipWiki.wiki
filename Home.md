@@ -142,8 +142,8 @@ As you sink all of your opponent’s ships, you would be announced the winner. H
 
 # 6) Assets
 
-Sound sound = Gdx.audio.newSound(Gdx.files.internal("wiki/slap.mp3"));
+`Sound` sound = Gdx.audio.newSound(Gdx.files.internal("wiki/slap.mp3"));
 
-sound.play(1.0f);
+`sound.play(1.0f);`
 
 ***
