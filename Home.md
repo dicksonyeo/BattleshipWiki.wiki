@@ -143,4 +143,5 @@ As you sink all of your opponent’s ships, you would be announced the winner. H
 # 6) Assets
 
 <audio src="slap.mp3" controls preload></audio>
+
 ***
