@@ -43,6 +43,47 @@ Once you have won one or a few matches, you can view them once you click on 'Arc
 
 # 4) User Interface 
 
+For any of the screens you have noted, describe the details. Be particular about the in-game interaction the player does. Note visual changes and sounds that would be played.
+
+The Battleship, home page.
+
+The user grid, which is a 10x10 grid layout and its contain 10 shapes and these shapes are divided in to four type of lengths which can be seen in the figure above. 
+
+The opponent grid layout, in the user perspective. The size of the grid layout is the same as the user grid layout which is a 10x10 and the amount of each shapes of the four types are the same.
+
+User are able to see how many player are currently online	
+
+User are able to choose the language they prefer.
+
+User are able to choose to randomize the shapes by clicking the randomize button, and the shapes will randomly auto place by the system itself .
+
+User are able to choose the reset button which is the customizing of the shapes places in the grid layout features, user can choose to customize the places of the shapes in the way they like within the grid layout.
+
+User can choose to leave the game if they feel to leave or feel uncomfortable .
+
+User able to choose to play whoever he or she may like by sharing the link given by the system to the other person and then the game of both of them will be linked and then they are able to play together.
+
+This is how the game play looks like , once the opponent or user clicked on the shapes from your grid layout in the shape will appear a 'X' on the square clicked and once the shapes is fully clicked the shape will be boxed totally proving the shapes had been complete and the opponent may proceed to click other type of shapes that are left and if the opponent or user happens to click the places that not in the shape and a ‘.’ will appear.
+
+User are also able to chat with their opponent.
+
+Once a shape is completely clicked the diagram that show all the shapes will turn red once the shape is complete which mean that the shapes has been crossed out.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ***
 
 # 5) Gameplay
